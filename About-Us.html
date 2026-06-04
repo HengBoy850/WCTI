@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
+        rel="stylesheet"
+    />
+    <script src="https://kit.fontawesome.com/2872718bc0.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    *{
+        scroll-behavior: smooth;
+    }
+    
+      
+    </style>
+
+<body>
+    <nav id="navbar" class="bg-transparent fixed w-full top-0 left-0 z-50 transition-all duration-500">
+        <div class="max-w-screen-xl mx-auto flex items-center justify-between p-4">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                
+
+                <!--Normal <span class="text-4xl font-bold text-white"> 
+                    Coffeine
+                </span>-->
+
+                <!--(1)Elegant & Luxury Coffee Shop <span class="text-4xl font-bold text-white font-serif tracking-wide"> 
+                    Coffeine
+                </span>-->
+                
+                <!--(2)Modern Coffee Brand  <span class="text-4xl font-extrabold text-white tracking-widest">
+                        Coffeine
+                </span>-->
+                <!--(The best recommend) (3)Cozy Café Style <span class="text-4xl italic font-semibold text-amber-100">
+                    Coffeine
+                </span> -->
+                <!--(4)Premium Coffee + Glow Effect <span class="text-4xl font-bold text-white tracking-wide drop-shadow-[0_0_8px_white]">
+                    Coffeine
+                </span> -->
+                <!-- use with font google put it in the head <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet"> -->
+                <!--(5) it like number (1) <span class="text-4xl text-white tracking-wide"
+                style="font-family: 'Playfair Display', serif;">
+                    Coffeine
+                </span> -->
+                <!--(6) Starbucks <span class="text-3xl font-bold uppercase tracking-[4px] text-white">
+                    Coffeine
+                </span>  -->
+                <span class="text-4xl italic font-semibold text-amber-100">
+                    Coffeine
+                </span>
+               
+            </div>
+
+            <!-- Right Side -->
+            <div class="flex items-center gap-2 md:order-2">
+
+                <!-- MOBILE SEARCH BUTTON -->
+                <button
+                    data-collapse-toggle="mobile-search"
+                    type="button"
+                    class="md:hidden flex items-center justify-center w-10 h-10 rounded-3xl bg-gray-100 text-black "
+                >
+                    <svg
+                        class="w-6 h-6"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                    >
+                        <path
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-width="2"
+                            d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"
+                        />
+                    </svg>
+                </button>
+
+                <!-- DESKTOP SEARCH BUTTON -->
+                <button
+                    data-collapse-toggle="desktop-search"
+                    type="button"
+                    class="hidden md:flex items-center justify-center w-10 h-10 rounded-3xl bg-gray-100 text-black font-bold"
+                >
+                    <svg
+                        class="w-6 h-6"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                    >
+                        <path
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-width="2"
+                            d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"
+                        />
+                    </svg>
+                </button>
+
+                <!-- MOBILE MENU BUTTON -->
+                <button
+                    data-collapse-toggle="navbar-menu"
+                    type="button"
+                    class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-gray-100"
+                >
+                    <svg
+                        class="w-6 h-6"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                    >
+                        <path
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-width="2"
+                            d="M5 7h14M5 12h14M5 17h14"
+                        />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- DESKTOP MENU -->
+            <div class="hidden md:flex items-center gap-8">
+
+                <a href="index.html" class="font-medium hover:text-orange-400 text-white text-xl font-serif tracking-wide transition duration-300">
+                    Home
+                </a>
+                <a href="Menu.html" class="font-medium hover:text-amber-400 text-white text-xl font-serif tracking-wide transition duration-300 ">
+                    Menu
+                </a>
+
+                <a href="#" class="font-medium hover:text-yellow-200 text-white text-xl font-serif tracking-wide transition duration-300">
+                    About Us
+                </a>
+
+                <a href="#" class="openForm font-medium hover:text-yellow-400 text-white text-xl font-serif tracking-wide transition duration-300">
+                    Facilities
+                </a>
+
+            </div>
+        </div>
+
+        <!-- ================================= -->
+        <!-- MOBILE SEARCH -->
+        <!-- SHOW ONLY ON PHONE -->
+        <!-- ================================= -->
+
+        <div
+            id="mobile-search"
+            class="hidden md:hidden px-4 pb-4"
+        >
+            <div class="relative">
+
+                <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                    <svg
+                        class="w-4 h-4 text-gray-500"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                    >
+                        <path
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-width="2"
+                            d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"
+                        />
+                    </svg>
+                </div>
+
+                <input
+                    type="text"
+                    class="block w-full pl-10 p-2.5 border rounded-lg"
+                    placeholder="Search"
+                />
+            </div>
+        </div>
+
+        <!-- ================================= -->
+        <!-- DESKTOP SEARCH -->
+        <!-- SHOW ONLY ON DESKTOP -->
+        <!-- ================================= -->
+
+        <div
+            id="desktop-search"
+            class="hidden px-4 pb-4"
+        >
+            <div class="max-w-sm ml-auto">
+
+                <div class="relative">
+
+                    <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                        <svg
+                            class="w-4 h-4 text-gray-500"
+                            xmlns="http://www.w3.org/2000/svg"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                        >
+                            <path
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-width="2"
+                                d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"
+                            />
+                        </svg>
+                    </div>
+
+                    <input
+                        type="text"
+                        class="block w-full pl-10 p-2.5 border rounded-lg"
+                        placeholder="Search"
+                    />
+                </div>
+            </div>
+        </div>
+
+        <!-- ================================= -->
+        <!-- MOBILE MENU -->
+        <!-- ================================= -->
+
+        <div
+            id="navbar-menu"
+            class="hidden md:hidden px-4 pb-4"
+        >
+            <ul class="flex flex-col gap-3 border rounded-lg p-4 bg-gray-50">
+
+                <li>
+                    <a href="index.html" class="block hover:text-orange-400 font-serif tracking-wide transition duration-300">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a href="Menu.html" class="block hover:text-amber-400 font-serif tracking-wide transition duration-300">
+                        Menu
+                    </a>
+                </li>
+                
+
+                <li>
+                    <a href="#" class="block hover:text-yellow-200 font-serif tracking-wide transition duration-300">
+                        About Us
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="openForm block hover:text-yellow-400 font-serif tracking-wide transition duration-300">
+                        Facilities
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+    </nav>
+
+    
+
+    <!-- ABOUT COFFEE SHOP SECTION -->
+<section class="relative bg-[#E8DED2] py-24 px-6 overflow-hidden">
+
+    <!-- Decorative Blur -->
+    <div class="absolute top-0 left-0 w-80 h-80 bg-[#D6C2A8] opacity-20 blur-3xl rounded-full"></div>
+    <div class="absolute bottom-0 right-0 w-96 h-96 bg-[#C8A27A] opacity-20 blur-3xl rounded-full"></div>
+
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center relative z-10">
+
+        <!-- LEFT SIDE -->
+        <div>
+
+            <!-- Tag -->
+            <span class="uppercase tracking-[0.35em] text-sm text-[#A06B3C] font-semibold">
+                Welcome To Our Café
+            </span>
+
+            <!-- Heading -->
+            <h2 class="mt-5 text-5xl md:text-6xl font-bold leading-tight text-[#2C1810]">
+                A Peaceful Place <br>
+                For Coffee Lovers
+            </h2>
+
+            <!-- Line -->
+            <div class="w-28 h-1 bg-[#8B5E3C] rounded-full mt-6"></div>
+
+            <!-- Description -->
+            <p class="mt-8 text-lg leading-8 text-[#5B4332]">
+                Step into a warm and elegant atmosphere filled with the aroma of 
+                freshly brewed coffee, handcrafted desserts, and relaxing moments. 
+                Our coffee shop is designed for comfort, creativity, and connection.
+            </p>
+
+            <p class="mt-5 text-lg leading-8 text-[#5B4332]">
+                Whether you are enjoying a quiet morning, meeting friends, or working 
+                peacefully, every detail is made to create a cozy café experience.
+            </p>
+
+            <!-- Features -->
+            <div class="grid sm:grid-cols-2 gap-6 mt-10">
+
+                <!-- Feature 1 -->
+                <div class="bg-[#F8F5F2] p-6 rounded-3xl shadow-lg border border-amber-900/10 hover:-translate-y-1 transition duration-300">
+                    <div class="w-14 h-14 flex items-center justify-center bg-[#E7D6C3] rounded-2xl mb-4">
+
+                        <!-- Coffee Icon -->
+                        <svg class="w-7 h-7 text-[#6F4E37]" fill="none" stroke="currentColor" 
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                            d="M8 8h8v6a4 4 0 01-8 0V8zm8 1h1a2 2 0 010 4h-1"/>
+                        </svg>
+
+                    </div>
+
+                    <h4 class="text-xl font-semibold text-[#3E2723]">
+                        Premium Coffee
+                    </h4>
+
+                    <p class="mt-2 text-[#6D4C41] text-sm leading-6">
+                        Freshly roasted beans crafted into rich and flavorful drinks.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-[#F8F5F2] p-6 rounded-3xl shadow-lg border border-amber-900/10 hover:-translate-y-1 transition duration-300">
+                    <div class="w-14 h-14 flex items-center justify-center bg-[#E7D6C3] rounded-2xl mb-4">
+
+                        <!-- Home Icon -->
+                        <svg class="w-7 h-7 text-[#6F4E37]" fill="none" stroke="currentColor" 
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                            d="M3 10l9-7 9 7v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9z"/>
+                        </svg>
+
+                    </div>
+
+                    <h4 class="text-xl font-semibold text-[#3E2723]">
+                        Cozy Interior
+                    </h4>
+
+                    <p class="mt-2 text-[#6D4C41] text-sm leading-6">
+                        Elegant spaces made for relaxation, work, and conversation.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Button -->
+            <div class="mt-12">
+                <a href="Menu.html"
+                    class="inline-flex items-center gap-3 bg-[#6F4E37] hover:bg-[#5C4033] text-white px-8 py-4 rounded-full text-lg font-medium shadow-xl transition duration-300">
+
+                    Explore Our Menu
+
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" 
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" 
+                            stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+
+                </a>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE CAROUSEL -->
+        <div class="relative">
+
+            <!-- Main Card -->
+            <div class="bg-[#F8F5F2] p-5 rounded-[40px] shadow-2xl border border-amber-900/10">
+
+                <!-- Carousel -->
+                <div id="default-carousel" class="relative w-full" data-carousel="slide">
+
+                    <!-- Carousel wrapper -->
+                    <div class="relative h-[500px] overflow-hidden rounded-[30px]">
+
+                        <!-- Item 1 -->
+                        <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
+                            <img 
+                                src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop"
+                                class="absolute block w-full h-full object-cover"
+                                alt="Coffee Shop"
+                            >
+
+                            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/70 to-transparent p-8">
+                                <h3 class="text-3xl font-bold text-white">
+                                    Fresh Morning Coffee
+                                </h3>
+                                <p class="text-white/80 mt-2">
+                                    Start your day with rich handcrafted flavors.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                            <img 
+                                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop"
+                                class="absolute block w-full h-full object-cover"
+                                alt="Coffee Interior"
+                            >
+
+                            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/70 to-transparent p-8">
+                                <h3 class="text-3xl font-bold text-white">
+                                    Cozy Café Atmosphere
+                                </h3>
+                                <p class="text-white/80 mt-2">
+                                    Relax and enjoy peaceful coffee moments.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                            <img 
+                                src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200&auto=format&fit=crop"
+                                class="absolute block w-full h-full object-cover"
+                                alt="Dessert"
+                            >
+
+                            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/70 to-transparent p-8">
+                                <h3 class="text-3xl font-bold text-white">
+                                    Handmade Desserts
+                                </h3>
+                                <p class="text-white/80 mt-2">
+                                    Sweet treats baked fresh every single day.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Indicators -->
+                    <div class="absolute z-30 flex -translate-x-1/2 bottom-6 left-1/2 space-x-3">
+                        <button type="button" class="w-3 h-3 rounded-full bg-white/70" data-carousel-slide-to="0"></button>
+                        <button type="button" class="w-3 h-3 rounded-full bg-white/40" data-carousel-slide-to="1"></button>
+                        <button type="button" class="w-3 h-3 rounded-full bg-white/40" data-carousel-slide-to="2"></button>
+                    </div>
+
+                    <!-- Previous -->
+                    <button type="button"
+                        class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-5 cursor-pointer group"
+                        data-carousel-prev>
+
+                        <span class="flex items-center justify-center w-12 h-12 rounded-full bg-white/30 backdrop-blur-md group-hover:bg-white/50 transition">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="m15 19-7-7 7-7"/>
+                            </svg>
+                        </span>
+
+                    </button>
+
+                    <!-- Next -->
+                    <button type="button"
+                        class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-5 cursor-pointer group"
+                        data-carousel-next>
+
+                        <span class="flex items-center justify-center w-12 h-12 rounded-full bg-white/30 backdrop-blur-md group-hover:bg-white/50 transition">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="m9 5 7 7-7 7"/>
+                            </svg>
+                        </span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Floating Badge -->
+            <div class="absolute -bottom-8 -left-6 bg-[#6F4E37] text-white px-8 py-5 rounded-3xl shadow-2xl">
+                <h4 class="text-3xl font-bold">15K+</h4>
+                <p class="text-sm tracking-wide text-white/80">
+                    Happy Coffee Lovers
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <footer class="bg-[#2B2118] text-[#F5E6D3] border-t border-amber-900/20">
+        <div class="max-w-screen-xl mx-auto px-6 py-14">
+
+            <!-- Top Section -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+
+                <!-- Logo & Description -->
+                <div>
+                    <a href="#" class="flex items-center gap-3 mb-5">
+                        <!-- Coffee Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            class="w-10 h-10 text-amber-300"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M8 21h8m-7-4h6a4 4 0 0 0 4-4V9H5v4a4 4 0 0 0 4 4Zm8-8h1a2 2 0 1 1 0 4h-1" />
+                        </svg>
+
+                        <span class="text-4xl italic font-serif text-amber-100">
+                            Coffeine
+                        </span>
+                    </a>
+
+                    <p class="text-[#C8B6A6] leading-relaxed text-sm">
+                        Freshly brewed coffee made with passion, warmth, and the finest coffee beans.
+                    </p>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h2 class="mb-5 text-lg font-semibold tracking-wide uppercase text-amber-200">
+                        Services
+                    </h2>
+
+                    <ul class="space-y-3 text-[#D8C3B1]">
+                        <li>
+                            <a href="#" class="hover:text-amber-300 transition flex items-center gap-2">
+                                
+                                <!-- Shop Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="w-4 h-4"
+                                    fill="none"
+                                    viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h18l-2 13H5L3 3Zm0 0L2 1m7 20a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm8 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z"/>
+                                </svg>
+
+                                Shop
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="index.html#block-btn" class="hover:text-amber-300 transition flex items-center gap-2">
+
+                                <!-- Order Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="w-4 h-4"
+                                    fill="none"
+                                    viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 17v-6h13v6M9 5h13v6H9V5Zm-4 0h4v12H5V5Z"/>
+                                </svg>
+
+                                Order Ahead
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="Menu.html" class="hover:text-amber-300 transition flex items-center gap-2">
+
+                                <!-- Menu Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="w-4 h-4"
+                                    fill="none"
+                                    viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M4 6h16M4 12h16M4 18h16"/>
+                                </svg>
+
+                                Menu
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Follow Us -->
+                <div>
+                    <h2 class="mb-5 text-lg font-semibold tracking-wide uppercase text-amber-200">
+                        Follow Us
+                    </h2>
+
+                    <ul class="space-y-3 text-[#D8C3B1]">
+                        <li>
+                            <a href="https://github.com/HengBoy850/Project-midterm-WCTI"
+                                class="hover:text-amber-300 transition flex items-center gap-2">
+
+                                <!-- GitHub Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="w-5 h-5"
+                                    fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path fill-rule="evenodd"
+                                        d="M12 2a10 10 0 0 0-3.162 19.49c.5.092.682-.217.682-.482
+                                        0-.237-.009-.866-.014-1.699-2.776.603-3.363-1.338-3.363-1.338
+                                        -.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608
+                                        1.004.07 1.532 1.031 1.532 1.031.892 1.529 2.341 1.087
+                                        2.91.832.091-.647.35-1.087.636-1.337-2.218-.252-4.555-1.109
+                                        -4.555-4.937 0-1.091.39-1.984 1.029-2.684-.103-.253-.446-1.27.098-2.647
+                                        0 0 .84-.269 2.75 1.025A9.564 9.564 0 0 1 12 6.844
+                                        c.85.004 1.705.115 2.504.337 1.909-1.294 2.748-1.025
+                                        2.748-1.025.546 1.377.202 2.394.1 2.647.64.7
+                                        1.028 1.593 1.028 2.684 0 3.838-2.341 4.682-4.566
+                                        4.93.359.31.678.92.678 1.855 0 1.337-.012 2.419-.012
+                                        2.747 0 .268.18.58.688.481A10.001 10.001 0 0 0 12 2Z"
+                                        clip-rule="evenodd"/>
+                                </svg>
+
+                                GitHub
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://discord.gg/sAkVMmhJ"
+                                class="hover:text-amber-300 transition flex items-center gap-2">
+
+                                <!-- Discord Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="w-5 h-5"
+                                    fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path d="M20.317 4.369A19.791 19.791 0 0 0 15.885 3
+                                    c-.191.328-.403.775-.553 1.124a18.27 18.27 0 0 0-5.487
+                                    0A12.64 12.64 0 0 0 9.29 3a19.736 19.736 0 0 0-4.438
+                                    1.372C2.053 8.605 1.335 12.733 1.691 16.803a19.9 19.9
+                                    0 0 0 5.993 3.03c.486-.665.918-1.37 1.287-2.107
+                                    -.653-.247-1.274-.549-1.85-.892.155-.114.306-.233.452-.356
+                                    a14.427 14.427 0 0 0 12.122 0c.147.123.298.242.453.356
+                                    -.578.343-1.2.645-1.852.892.37.737.803 1.442 1.288
+                                    2.107a19.89 19.89 0 0 0 6-3.03c.418-4.708-.716-8.799-3.267-12.434Z"/>
+                                </svg>
+
+                                Discord
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h2 class="mb-5 text-lg font-semibold tracking-wide uppercase text-amber-200">
+                        Contact
+                    </h2>
+
+                    <ul class="space-y-3 text-[#D8C3B1] text-sm">
+                        <li class="flex items-center gap-2">
+                            
+                            <!-- Email Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                class="w-4 h-4"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M16 12H8m8 4H8m8-8H8m-2 12h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2Z"/>
+                            </svg>
+
+                            coffee@coffeine.com
+                        </li>
+
+                        <li class="flex items-center gap-2">
+
+                            <!-- Location Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                class="w-4 h-4"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828
+                                    0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/>
+                            </svg>
+
+                            Phnom Penh, Cambodia
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="border-t border-amber-900/20 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+
+                <p class="text-sm text-[#B89F8A] text-center md:text-left">
+                    © 2026 Coffeine. Crafted with warmth & coffee.
+                </p>
+
+                <!-- Social Icons -->
+                <div class="flex items-center gap-5">
+
+                    <a href="#" class="hover:text-amber-300 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            class="w-5 h-5"
+                            fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path d="M13 3h4V0h-4a5 5 0 0 0-5 5v3H5v4h3v12h5V12h4l1-4h-5V5a1 1 0 0 1 1-1Z"/>
+                        </svg>
+                    </a>
+
+                    <a href="#" class="hover:text-amber-300 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            class="w-5 h-5"
+                            fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path d="M7.75 2C4.574 2 2 4.574 2 7.75v8.5C2 19.426 4.574 22 7.75 22h8.5C19.426 22 22 19.426 22 16.25v-8.5C22 4.574 19.426 2 16.25 2h-8.5Zm8.75 2a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Z"/>
+                        </svg>
+                    </a>
+
+                    <a href="#" class="hover:text-amber-300 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            class="w-5 h-5"
+                            fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path d="M22 5.8a8.5 8.5 0 0 1-2.357.646A4.118 4.118 0 0 0 21.448 4.1a8.224 8.224 0 0 1-2.605.996A4.107 4.107 0 0 0 11.85 8.03a11.65 11.65 0 0 1-8.457-4.287 4.106 4.106 0 0 0 1.27 5.477A4.072 4.072 0 0 1 2.8 8.713v.052a4.108 4.108 0 0 0 3.292 4.023 4.095 4.095 0 0 1-1.853.07 4.108 4.108 0 0 0 3.834 2.85A8.233 8.233 0 0 1 2 17.54a11.616 11.616 0 0 0 6.29 1.84c7.547 0 11.675-6.253 11.675-11.675 0-.178-.004-.355-.012-.53A8.18 8.18 0 0 0 22 5.8Z"/>
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="loginForm" class="hidden fixed inset-0 bg-black/40 flex justify-center items-center z-50 p-4">
+
+    <!-- Form Card -->
+    <div class="relative w-full max-w-md bg-[#F8F5F2] rounded-[32px] shadow-2xl border border-amber-900/10 p-8 md:p-10">
+
+        <!-- X Button -->
+        <button id="closeForm"
+            class="absolute top-5 right-5 w-10 h-10 flex items-center justify-center rounded-full bg-white/30 hover:bg-white text-amber-950 text-lg shadow-md transition duration-300"
+        >
+            ✕
+        </button>
+
+        <!-- Heading -->
+        <div class="text-center mb-8">
+            <h2 class="text-3xl md:text-4xl font-serif text-amber-950 mb-3">
+                Welcome Back
+            </h2>
+            <p class="text-amber-900/70 text-sm md:text-base">
+                Sign in to continue your coffee journey
+            </p>
+        </div>
+
+        <!-- Form -->
+        <form class="space-y-5">
+
+            <!-- Email -->
+            <div>
+                <label for="email" class="block text-sm font-medium text-amber-950 mb-2">
+                    Email Address
+                </label>
+
+                <input 
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    class="w-full bg-white border border-amber-900/10 rounded-2xl px-5 py-3.5 text-amber-950 placeholder:text-amber-900/40 focus:outline-none focus:ring-2 focus:ring-amber-800/20 transition"
+                    required
+                >
+            </div>
+
+            <!-- Password -->
+            <div>
+                <label for="password" class="block text-sm font-medium text-amber-950 mb-2">
+                    Password
+                </label>
+
+                <input 
+                    type="password"
+                    id="password"
+                    placeholder="••••••••"
+                    class="w-full bg-white border border-amber-900/10 rounded-2xl px-5 py-3.5 text-amber-950 placeholder:text-amber-900/40 focus:outline-none focus:ring-2 focus:ring-amber-800/20 transition"
+                    required
+                >
+            </div>
+
+            <!-- Checkbox -->
+            <div class="flex items-start gap-3 pt-1">
+                <input 
+                    id="remember"
+                    type="checkbox"
+                    class="mt-1 w-4 h-4 rounded border-amber-900/20 text-amber-800 focus:ring-amber-700"
+                >
+
+                <label for="remember" class="text-sm text-amber-900/70 leading-relaxed">
+                    I agree to the 
+                    <a href="#" class="text-amber-950 font-medium hover:underline">
+                        terms & conditions
+                    </a>
+                </label>
+            </div>
+
+            <!-- Button -->
+            <button 
+                type="submit"
+                class="w-full bg-amber-900 hover:bg-amber-950 text-white font-medium py-3.5 rounded-2xl transition duration-300 shadow-lg hover:shadow-xl"
+            >
+                Sign In
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
+
+    <script src="Menu.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+    
+</body>
+</html>

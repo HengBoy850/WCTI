@@ -1,0 +1,2617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Shop</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
+        rel="stylesheet"
+    />
+    <script src="https://kit.fontawesome.com/2872718bc0.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<style>
+    *{
+        scroll-behavior: smooth;
+    }
+    
+      
+    </style>
+
+<body class="bg-gray-300">
+
+    <nav id="navbar" class="bg-transparent fixed w-full top-0 left-0 z-50 transition-all duration-500">
+        <div class="max-w-screen-xl mx-auto flex items-center justify-between p-4">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                
+
+                <!--Normal <span class="text-4xl font-bold text-white"> 
+                    Coffeine
+                </span>-->
+
+                <!--(1)Elegant & Luxury Coffee Shop <span class="text-4xl font-bold text-white font-serif tracking-wide"> 
+                    Coffeine
+                </span>-->
+                
+                <!--(2)Modern Coffee Brand  <span class="text-4xl font-extrabold text-white tracking-widest">
+                        Coffeine
+                </span>-->
+                <!--(The best recommend) (3)Cozy Café Style <span class="text-4xl italic font-semibold text-amber-100">
+                    Coffeine
+                </span> -->
+                <!--(4)Premium Coffee + Glow Effect <span class="text-4xl font-bold text-white tracking-wide drop-shadow-[0_0_8px_white]">
+                    Coffeine
+                </span> -->
+                <!-- use with font google put it in the head <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet"> -->
+                <!--(5) it like number (1) <span class="text-4xl text-white tracking-wide"
+                style="font-family: 'Playfair Display', serif;">
+                    Coffeine
+                </span> -->
+                <!--(6) Starbucks <span class="text-3xl font-bold uppercase tracking-[4px] text-white">
+                    Coffeine
+                </span>  -->
+                <span class="text-4xl italic font-semibold text-amber-100">
+                    Coffeine
+                </span>
+               
+            </div>
+
+            <!-- Right Side -->
+            <div class="flex items-center gap-2 md:order-2">
+
+                <!-- MOBILE SEARCH BUTTON -->
+                <button
+                    data-collapse-toggle="mobile-search"
+                    type="button"
+                    class="md:hidden flex items-center justify-center w-10 h-10 rounded-3xl bg-gray-100 text-black "
+                >
+                    <svg
+                        class="w-6 h-6"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                    >
+                        <path
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-width="2"
+                            d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"
+                        />
+                    </svg>
+                </button>
+
+                <!-- DESKTOP SEARCH BUTTON -->
+                <button
+                    data-collapse-toggle="desktop-search"
+                    type="button"
+                    class="hidden md:flex items-center justify-center w-10 h-10 rounded-3xl bg-gray-100 text-black font-bold"
+                >
+                    <svg
+                        class="w-6 h-6"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                    >
+                        <path
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-width="2"
+                            d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"
+                        />
+                    </svg>
+                </button>
+
+                <!-- MOBILE MENU BUTTON -->
+                <button
+                    data-collapse-toggle="navbar-menu"
+                    type="button"
+                    class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-gray-100"
+                >
+                    <svg
+                        class="w-6 h-6"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                    >
+                        <path
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-width="2"
+                            d="M5 7h14M5 12h14M5 17h14"
+                        />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- DESKTOP MENU -->
+            <div class="hidden md:flex items-center gap-8">
+
+                <a href="#" class="font-medium hover:text-orange-400 text-white text-xl font-serif tracking-wide transition duration-300">
+                    Home
+                </a>
+                <a href="Menu.html" class="font-medium hover:text-amber-400 text-white text-xl font-serif tracking-wide transition duration-300 ">
+                    Menu
+                </a>
+
+                <a href="About-Us.html" class="font-medium hover:text-yellow-200 text-white text-xl font-serif tracking-wide transition duration-300">
+                    About Us
+                </a>
+
+                <a href="#" class="openForm font-medium hover:text-yellow-400 text-white text-xl font-serif tracking-wide transition duration-300">
+                    Facilities
+                </a>
+
+            </div>
+        </div>
+
+        <!-- ================================= -->
+        <!-- MOBILE SEARCH -->
+        <!-- SHOW ONLY ON PHONE -->
+        <!-- ================================= -->
+
+        <div
+            id="mobile-search"
+            class="hidden md:hidden px-4 pb-4"
+        >
+            <div class="relative">
+
+                <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                    <svg
+                        class="w-4 h-4 text-gray-500"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                    >
+                        <path
+                            stroke="currentColor"
+                            stroke-linecap="round"
+                            stroke-width="2"
+                            d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"
+                        />
+                    </svg>
+                </div>
+
+                <input
+                    type="text"
+                    class="block w-full pl-10 p-2.5 border rounded-lg"
+                    placeholder="Search"
+                />
+            </div>
+        </div>
+
+        <!-- ================================= -->
+        <!-- DESKTOP SEARCH -->
+        <!-- SHOW ONLY ON DESKTOP -->
+        <!-- ================================= -->
+
+        <div
+            id="desktop-search"
+            class="hidden px-4 pb-4"
+        >
+            <div class="max-w-sm ml-auto">
+
+                <div class="relative">
+
+                    <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                        <svg
+                            class="w-4 h-4 text-gray-500"
+                            xmlns="http://www.w3.org/2000/svg"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                        >
+                            <path
+                                stroke="currentColor"
+                                stroke-linecap="round"
+                                stroke-width="2"
+                                d="m21 21-3.5-3.5M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"
+                            />
+                        </svg>
+                    </div>
+
+                    <input
+                        type="text"
+                        class="block w-full pl-10 p-2.5 border rounded-lg"
+                        placeholder="Search"
+                    />
+                </div>
+            </div>
+        </div>
+
+        <!-- ================================= -->
+        <!-- MOBILE MENU -->
+        <!-- ================================= -->
+
+        <div
+            id="navbar-menu"
+            class="hidden md:hidden px-4 pb-4"
+        >
+            <ul class="flex flex-col gap-3 border rounded-lg p-4 bg-gray-50">
+
+                <li>
+                    <a href="#" class="block hover:text-orange-400 font-serif tracking-wide transition duration-300">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a href="Menu.html" class="block hover:text-amber-400 font-serif tracking-wide transition duration-300">
+                        Menu
+                    </a>
+                </li>
+                
+
+                <li>
+                    <a href="About-Us.html" class="block hover:text-yellow-200 font-serif tracking-wide transition duration-300">
+                        About Us
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" class="openForm block hover:text-yellow-400 font-serif tracking-wide transition duration-300">
+                        Facilities
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+    </nav>
+    
+    <div class="relative">
+    <!-- <img  
+        src="https://png.pngtree.com/thumb_back/fh260/background/20260316/pngtree-coffee-break-with-beans-image_21587324.webp" 
+        alt="Coffee Image"
+        class="w-full h-[70vh] md:h-[90vh] object-cover"
+    />-->
+
+    <video 
+        class="w-full h-[70vh] md:h-[90vh] object-cover"
+        autoplay 
+        muted 
+        loop 
+        playsinline
+    >
+        <source src="700_F_481358641_4uyOioGYFnr84S6nC5u1XxTGQa8qN2ui_ST.mp4" type="video/mp4" />
+    </video>
+
+
+
+    <!-- class="w-full h-screen object-cover" -->
+    <!-- class="w-full h-[60vh] md:h-screen object-cover"  Phone → h-[60vh] Desktop → md:h-screen -->
+    <!-- class="w-full h-[70vh] md:h-[90vh] object-cover" Mobile → 70% screen height Desktop → 90% screen height -->
+    <!-- class="w-full h-[500px] md:h-screen object-cover" Phone → fixed 500px Desktop → full screen -->
+
+    <!-- Dark overlay -->
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <!-- Text on image -->
+    <div class="absolute top-1/2 left-6 md:left-[8%] right-5 md:right-auto -translate-y-1/2 text-white max-w-[390px]">
+        <!-- left-5 → adds left space on phone
+            right-5 → adds right space on phone
+            md:left-[8%] → desktop keeps your old layout
+            max-w-[370px] → prevents overflow
+            text-3xl md:text-5xl → smaller text on mobile
+            leading-tight → better spacing for mobile text -->
+        
+        <p class="wave text-lg md:text-xl font-medium mb-4" style="font-family: 'Pacifico', cursive;">
+            <span>W</span>
+            <span>E</span>
+            <span>L</span>
+            <span>C</span>
+            <span>O</span>
+            <span>M</span>
+            <span>E</span>
+        </p>
+
+        <!-- <p class="text-lg md:text-xl font-serif font-medium mb-4"> 
+            WELCOME
+        </p>-->
+        <!-- <p class="text-lg md:text-xl font-medium mb-4 font-sans"> 
+            WELCOME
+        </p>-->
+
+
+
+        <!-- <p class="text-3xl md:text-5xl font-bold mb-3 leading-tight" style="font-family: 'Libre Baskerville', serif;"> 
+            We serve the richest coffee in the city!
+        </p>-->
+        <!-- <p class="text-3xl md:text-5xl font-bold mb-3 leading-tight" style="font-family: 'Cormorant Garamond', serif;">  
+            We serve the richest coffee in the city!
+        </p>-->
+        <p class="typing text-3xl md:text-5xl font-bold mb-3 leading-tight font-serif">
+            We serve the 
+        </p>
+        <p class="typing text-3xl md:text-5xl font-bold mb-3 leading-tight font-serif"> 
+            richest coffee in
+        </p>
+        <p class="typing text-3xl md:text-5xl font-bold mb-3 leading-tight font-serif">
+            the city!
+        </p>
+
+
+
+        <p class="text-lg md:text-base text-gray-200 mb-6">
+            Enjoy rich flavors, cozy moments, and the perfect atmosphere in every visit.
+        </p>
+
+         
+    
+           
+        <!-- <div class="flex w-full"> -->
+            <!-- class="flex items-center justify-between w-full px-6 bg-black"> flex → puts buttons in one row
+                        justify-between → left and right side
+                        items-center → vertically centered
+                        w-full → takes full width
+                        px-6 → spacing from screen edges -->
+    
+            <!-- <button class="bg-amber-700 hover:bg-amber-800 px-6 py-3 rounded-xl font-semibold text-white"> 
+                Order Now
+            </button>
+
+            <button class="ml-auto bg-amber-700 hover:bg-amber-800 px-6 py-3 rounded-xl font-semibold text-white">
+                Explore More
+            </button>--> 
+            <!-- First button stays at the far left, ml-auto pushes the second button to the far right -->
+
+        <!-- </div> -->
+        <div>
+            <button class="bg-amber-900 hover:bg-amber-800 px-6 py-3 rounded-xl font-semibold">
+                <a href="#block-btn">Order Now</a>
+                <i class="fa-solid fa-arrow-right ml-2"></i>
+            </button>
+            <button class="bg-transparent px-6 py-3 rounded-xl font-semibold ml-6 border-2 border-white/30 hover:border-white hover:shadow-[0_0_15px_white] transition duration-300">
+                <!-- border-2 border-white/30 hover:border-white hover:shadow-[0_0_15px_white] transition duration-300
+                    border-2
+                    → Makes the border thickness 2px.
+                    border-white/30
+                    → Border color is white with 30% opacity.
+                    (/30 = transparency)
+                    hover:border-white
+                    → When mouse hovers, border changes to full white.
+
+                    hover:shadow-[0_0_15px_white]
+                        → Adds a glowing white shadow on hover.
+
+                        This means:
+
+                        box-shadow: 0 0 15px white;
+                        first 0 → horizontal shadow
+                        second 0 → vertical shadow
+                        15px → blur/glow size
+                        white → shadow color
+                    transition
+                    → Makes changes animate smoothly.
+                    duration-300
+                    → Animation speed = 300ms (0.3 seconds). -->
+                <a href="https://www.google.com/search?sca_esv=651967e9643d063a&rlz=1C1JJTC_enKH1144KH1144&sxsrf=ANbL-n6k7kqQq_45Zz3EIPbNGPXl_NwJCg:1780469650788&udm=2&fbs=ADc_l-YD9w-NHocjLPh1yM8LCvqk5M6KjgqoJ-Oq1CSJMN-ACrJGHc0nrr3AbnYlu86-FuiPBWkMTWhJaJ6MLVl7_nX7JhbpdeBwEWrnuaETRLPElyXIQR8cgVY-A9wNfZioMy4CHC9GwSqM5qDMB4q-_7Y4OXjlAPvS4WHj4Q5mW0gIV9WeumjfNPVH21StmwkqSecVvsAdWznzmXNsFodI_97kp8YnwsKHdv3kz9uvjcyzKBbUdFs&q=More+about+menu+of+coffee+shop&sa=X&ved=2ahUKEwjd88WovuqUAxWicmwGHWllJAQQtKgLegQIFxAB&biw=1536&bih=730&dpr=1.25#sv=CAMSVhoyKhBlLUpFV2FERHhyZzFZQWRNMg5KRVdhRER4cmcxWUFkTToOUHpaVkpLU0ZuVkZTeE0gBCocCgZtb3NhaWMSEGUtSkVXYUREeHJnMVlBZE0YADABGAcg58-QjAJKCBABGAEgASgB">Explore More</a>
+            </button>
+        </div>
+        
+
+    </div>
+</div>
+</div>
+    
+
+    
+
+    <div id="block-btn" class="flex justify-center items-center h-[150px] w-auto bg-[#E2D9CD]">
+
+        <div id="btn-hot" class="flex flex-col items-center m-10 md:m-16 cursor-pointer">
+            <i class="fa-solid fa-mug-hot text-4xl text-amber-950"></i>
+            <p class="mt-2 text-center">Hot Coffee</p>
+        </div>
+
+        <div id="btn-cold" class="flex flex-col items-center m-10 md:m-16 cursor-pointer">
+            <i class="fa-solid fa-glass-water text-4xl text-amber-950"></i>
+            <p class="mt-2 text-center">Cold Coffee</p>
+        </div>
+
+        <div id="btn-dessert" class="flex flex-col items-center m-10 md:m-16 cursor-pointer">
+            <i class="fa-solid fa-cheese text-4xl text-amber-950"></i>
+            <p class="mt-2 text-center">Dessert</p>
+        </div>
+
+    </div>
+
+    <div id="first-card-block">
+        <div class="flex justify-center items-center h-auto w-auto bg-gray-200">
+        <span class="text-xl md:text-4xl text-amber-950 font-serif font-medium mt-17 mb-17">
+            <!-- md:text-4xl → desktop/tablet size starting from md breakpoint, text-xl → mobile size -->
+            OUR SPECIAL HOT COFFEE
+        </span>
+        
+
+        
+
+
+    </div>
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 h-auto w-auto bg-gray-200 mb-10"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 px-10"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 pl-20 pr-6"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 pl-20 pr-6"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 px-4 sm:px-6 lg:pl-20 lg:pr-6"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 px-4 sm:px-6 lg:px-20">     -->
+        
+    
+        
+
+        
+        
+        
+
+
+    <div class="bg-gray-200 mb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-20">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download.jpg" 
+                    alt="Cappuccino Coffee"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.8 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Cappuccino
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    A rich and creamy cappuccino crafted with smooth espresso, steamed milk, and soft foam for the perfect coffee experience.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $2.50
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="images.jpg" 
+                    alt="Americano Coffee"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.7 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Americano
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    A smooth and bold Americano made with rich espresso and hot water, delivering a deep coffee flavor with a clean finish.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $2.00
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (1).jpg" 
+                    alt="Espressp Coffee"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.9 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Espresso
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    A strong and aromatic espresso crafted from finely ground coffee beans, delivering a rich flavor and smooth crema in every sip.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $1.80
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="Dulce-de-Leche-Latte-Recipe.jpg" 
+                    alt="Latte Coffee"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.8 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Latte
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                   A smooth and creamy latte made with rich espresso and silky steamed milk, creating a perfectly balanced and comforting coffee.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $2.30
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (2).jpg" 
+                    alt="Mocha Coffee"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.9 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Mocha
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                   A rich and chocolatey mocha blended with bold espresso, creamy milk, and smooth cocoa for a sweet and comforting coffee experience.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $2.80
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (3).jpg" 
+                    alt="Macchiato Coffee"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.8 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Macchiato
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                   A bold and flavorful macchiato featuring rich espresso topped with a touch of creamy milk foam for a smooth and balanced finish.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $2.40
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (4).jpg" 
+                    alt="Cortado Coffee"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.7 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Cortado
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    A smooth and balanced cortado made with equal parts rich espresso and warm steamed milk, creating a bold yet creamy coffee experience.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $2.20
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+      
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+    <div id="second-card-block" class="hidden-block">
+        <div class="flex justify-center items-center h-auto w-auto bg-gray-200">
+        <span class="text-xl md:text-4xl text-amber-950 font-serif font-medium mt-17 mb-17">
+            <!-- md:text-4xl → desktop/tablet size starting from md breakpoint, text-xl → mobile size -->
+            OUR SPECIAL COLD COFFEE
+        </span>
+        
+
+        
+
+
+    </div>
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 h-auto w-auto bg-gray-200 mb-10"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 px-10"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 pl-20 pr-6"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 pl-20 pr-6"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 px-4 sm:px-6 lg:pl-20 lg:pr-6"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 px-4 sm:px-6 lg:px-20">     -->
+        
+    
+        
+
+        
+        
+        
+
+
+    <div class="bg-gray-200 mb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-20">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (5).jpg" 
+                    alt="Iced Coffee"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.5 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Iced Coffee
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    A refreshing iced coffee made with smooth brewed espresso, chilled milk, and ice for a cool and energizing taste.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $2.50
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (6).jpg" 
+                    alt="ICED Latte"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.6 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Iced Latte
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    A smooth and creamy iced latte made with rich espresso, chilled milk, and ice for a light and refreshing coffee taste.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $2.50
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (7).jpg" 
+                    alt="Iced Mocha"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.7 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Iced Mocha
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    A rich and refreshing iced mocha made with espresso, chocolate syrup, chilled milk, and ice for a sweet coffee-chocolate blend.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $3.00
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (8).jpg" 
+                    alt="Iced Americano"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.8 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Iced Americano
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                   A bold and refreshing iced americano made with rich espresso, cold water, and ice for a smooth and strong coffee flavor.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $2.70
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="images (1).jpg" 
+                    alt="Vietnamese Iced Coffee (Cà Phê Sữa Đá)"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.9 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Vietnamese Iced Coffee (Cà Phê Sữa Đá)
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                   A bold and sweet Vietnamese iced coffee made with strong dark roast coffee, creamy condensed milk, and ice for a rich and refreshing taste.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $3.20
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (9).jpg" 
+                    alt="Frappuccino"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.8 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Frappuccino
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    A creamy and refreshing frappuccino blended with rich coffee, milk, ice, and sweet flavors for a smooth café-style treat.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $3.50
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+      
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <div id="third-card-block" class="hidden-block">
+        <div class="flex justify-center items-center h-auto w-auto bg-gray-200">
+        <span class="text-xl md:text-4xl text-amber-950 font-serif font-medium mt-17 mb-17">
+            <!-- md:text-4xl → desktop/tablet size starting from md breakpoint, text-xl → mobile size -->
+            OUR SPECIAL DESSERT
+        </span>
+        
+
+        
+
+
+    </div>
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 h-auto w-auto bg-gray-200 mb-10"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 px-10"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 pl-20 pr-6"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 pl-20 pr-6"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 px-4 sm:px-6 lg:pl-20 lg:pr-6"> -->
+    <!-- <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 bg-gray-200 mb-10 px-4 sm:px-6 lg:px-20">     -->
+        
+    
+        
+
+        
+        
+        
+
+
+    <div class="bg-gray-200 mb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-20">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (10).jpg" 
+                    alt="Cheesecake Dessert"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.9 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Cheesecake
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    A rich and creamy cheesecake with a buttery biscuit crust, topped with fresh cream for a smooth and delightful dessert experience.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $4.50
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (11).jpg" 
+                    alt="Chocolate Cake Dessert"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.8 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Chocolate Cake
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    A soft and moist chocolate cake layered with rich chocolate cream, delivering a deep cocoa flavor in every bite.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $8.00
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (12).jpg" 
+                    alt="Tiramisu Dessert"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.9 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Tiramisu
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    A classic Italian dessert made with espresso-soaked ladyfingers, creamy mascarpone layers, and a rich cocoa finish.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $5.50
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (13).jpg" 
+                    alt="Gelato Dessert"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.8 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Gelato
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                   A smooth and creamy Italian-style gelato made with rich flavors and a silky texture for a refreshing sweet treat.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $4.00
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (14).jpg" 
+                    alt="Mochi Dessert"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.7 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Mochi
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                   A soft and chewy Japanese rice cake filled with sweet and creamy flavors, offering a light and delightful dessert experience.
+        </p>
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $3.50
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (15).jpg" 
+                    alt="Yogurt Parfait Dessert"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.8 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Yogurt Parfait
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                  A refreshing layered dessert made with creamy yogurt, fresh fruits, crunchy granola, and a touch of honey for natural sweetness.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $4.20
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (17).jpg" 
+                    alt="Crème Brûlée Dessert"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.9 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Crème Brûlée
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                  A classic French dessert featuring silky vanilla custard topped with a crisp caramelized sugar layer for a rich and elegant taste.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $5.20
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="max-w-sm bg-[#f8f5f2] border-2 border-amber-900/20 rounded-3xl shadow-lg p-5 hover:shadow-2xl transition duration-300">
+    
+            <!-- Image -->
+            <div class="overflow-hidden rounded-2xl border-2 border-amber-900/10 p-2 bg-white">
+                <img 
+                    class="w-full h-64 object-cover rounded-xl hover:scale-105 transition duration-500" 
+                    src="download (16).jpg" 
+                    alt="Muffins Dessert"
+                />
+            </div>
+
+            <!-- Content -->
+            <div class="mt-5">
+
+                <!-- Rating -->
+                <div class="flex items-center justify-between mb-4">
+                    
+                    <div class="flex items-center space-x-1 text-yellow-500">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="text-sm font-medium bg-amber-100 text-amber-900 px-3 py-1 rounded-full border border-amber-200">
+                        4.7 Rating
+                    </span>
+                </div>
+
+                <!-- Title -->
+                <h2 class="text-3xl font-serif font-bold text-amber-950 mb-2">
+                    Muffins
+                </h2>
+
+                <!-- Description -->
+                <p class="text-gray-600 leading-relaxed text-sm">
+                    Soft and fluffy muffins baked to perfection, filled with rich flavors and a delightful sweetness in every bite.
+                </p>
+
+                <!-- Price + Button -->
+                <div class="flex items-center justify-between mt-6">
+                    
+                    <span class="text-3xl font-bold text-amber-950">
+                        $3.80
+                    </span>
+
+                    <button 
+                        class="openOrderForm bg-amber-950 hover:bg-amber-900 text-white px-5 py-2.5 rounded-xl shadow-md transition duration-300"
+                    >
+                        Order Now
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+      
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+    
+
+    <div class="w-full bg-[#E2D9CD] overflow-hidden">
+    
+        <div class="max-w-[1600px] mx-auto
+                    flex flex-col md:flex-row
+                    items-center justify-between">
+
+            <!-- Left Image -->
+            <div class="w-full md:w-1/3 flex justify-start">
+                <img 
+                    src="download.png"
+                    alt="Coffee Beans"
+                    class="w-full max-w-[500px] object-contain"
+                >
+            </div>
+
+            <!-- Center Content -->
+            <div class="w-full md:w-1/3 
+                        text-center md:text-left
+                        px-6 py-8 md:py-0">
+
+                <h2 class="text-2xl md:text-4xl 
+                        font-serif font-bold
+                        text-black leading-tight">
+                    Check Out Our Best <br>
+                    Coffee Beans
+                </h2>
+
+                <button class="mt-6 bg-[#3B2A1F] 
+                            hover:bg-[#2c1f17]
+                            text-white
+                            px-8 py-4
+                            rounded-full
+                            text-lg
+                            transition duration-300">
+                    <a href="https://www.google.com/search?sca_esv=dde5617a71b3e3fd&rlz=1C1JJTC_enKH1144KH1144&sxsrf=ANbL-n48kEzk5PcJgoMzmpjuDPMdg0sMFQ:1780474309244&udm=2&fbs=ADc_l-ZYgNFJLrKc6g4a1M2W4dEQgTu8FncSy8MpA30656ZQIzNwEXnELbpzoHxl71R4Iowp-x5ByjAn4XE_6bsB7cuqaN8QJCn8Er8NHttQ4vKOw_XKNBCQqULdT3GcRCnjyD2FUoGG-cDAFLPdP_Wvirbk4PhywmX3qvIrNPh1vO-Eebt0VnHd_LcRlMVUeQiz2_zwpZLDLePdwYrkgUU2fph0FH9OETSwIJB7CKyaIbhqdQX6zuo&q=explore+more+product+about+coffee+beans&sa=X&ved=2ahUKEwixt-_Vz-qUAxX3yDgGHXZqLLUQtKgLegQIEhAB&biw=1536&bih=730&dpr=1.25">Explore Out Products »</a>
+                </button>
+            </div>
+
+            <!-- Right Image -->
+            <div class="w-full md:w-1/3 flex justify-end">
+                <img 
+                    src="download.png"
+                    alt="Coffee Beans"
+                    class="w-full max-w-[500px] object-contain"
+                >
+            </div>
+
+        </div>
+    </div>
+
+    
+    <div class="flex justify-center items-center h-auto w-auto bg-gray-200">
+        <div class="flex flex-col items-center m-7 md:m-16 cursor-pointer">
+            <div class="text-center z-10 px-4">
+            
+                <!-- Top Text -->
+                <h2 
+                    class="text-xl sm:text-3xl md:text-5xl lg:text-6xl 
+                        text-amber-950 font-bold mb-2 md:mb-4 leading-tight"
+                    style="font-family: 'UnifrakturCook', cursive;"
+                >
+                    Come & Enjoy
+                </h2>
+
+                <!-- Main Title -->
+                <p class="text-sm sm:text-xl md:text-3xl lg:text-4xl 
+                        text-amber-950 font-serif font-medium 
+                        tracking-wide leading-snug">
+                    OUR HAPPY COFFEE MOMENTS
+                </p>
+
+                <!-- Subtitle -->
+                <span class="mt-2 md:mt-4 text-[11px] sm:text-sm md:text-base 
+                            text-amber-900/80 font-light tracking-wider">
+                    Fresh Coffee • Warm Smiles • Sweet Memories
+                </span>
+            </div>
+        </div>
+        
+        
+    </div>
+
+    <div id="block-feedback" class="flex flex-col items-center bg-gray-200 py-10 px-4 overflow-hidden">
+
+        <!-- Slider Wrapper -->
+        <div class="relative w-full max-w-3xl overflow-hidden">
+
+            <!-- Slider -->
+            <div id="feedback-slider" class="flex transition-transform duration-500 ease-in-out">
+
+                <!-- Feedback 1 -->
+                <div class="min-w-full px-2">
+                    <div class="bg-[#F8F5F2] border border-amber-900/10 rounded-3xl shadow-xl p-8">
+
+                        <div class="flex items-center gap-4 mb-5">
+                            <img 
+                                class="w-14 h-14 rounded-full object-cover border-2 border-amber-900/20" 
+                                src="photo_2026-02-26_18-45-06.jpg" 
+                                alt="Customer"
+                            >
+
+                            <div>
+                                <h3 class="text-lg font-semibold text-amber-950">
+                                    Sovann
+                                </h3>
+
+                                <p class="text-sm text-amber-900/70">
+                                    Coffee Lover • Since 2022
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Stars -->
+                        <div class="flex gap-1 text-yellow-500 mb-4">
+                            ★ ★ ★ ★ ☆
+                        </div>
+
+                        <h2 class="text-2xl font-serif text-amber-950 mb-3">
+                            Smooth & Rich Flavor
+                        </h2>
+
+                        <p class="text-amber-900/80 leading-relaxed mb-5">
+                            “The aroma was absolutely wonderful and the coffee tasted smooth, rich,
+                            and perfectly balanced.”
+                        </p>
+
+                        <div class="text-sm text-amber-900/60 border-t border-amber-900/10 pt-4">
+                            Reviewed on June 2026
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Feedback 2 -->
+                <div class="min-w-full px-2">
+                    <div class="bg-[#F8F5F2] border border-amber-900/10 rounded-3xl shadow-xl p-8">
+
+                        <div class="flex items-center gap-4 mb-5">
+                            <img 
+                                class="w-14 h-14 rounded-full object-cover border-2 border-amber-900/20" 
+                                src="photo_2026-02-26_18-45-02.jpg" 
+                                alt="Customer"
+                            >
+
+                            <div>
+                                <h3 class="text-lg font-semibold text-amber-950">
+                                    Sokheng
+                                </h3>
+
+                                <p class="text-sm text-amber-900/70">
+                                    Espresso Fan • Since 2021
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-1 text-yellow-500 mb-4">
+                            ★ ★ ★ ★ ★
+                        </div>
+
+                        <h2 class="text-2xl font-serif text-amber-950 mb-3">
+                            Amazing Coffee Experience
+                        </h2>
+
+                        <p class="text-amber-900/80 leading-relaxed mb-5">
+                            “One of the best cappuccinos I’ve ever tasted. The atmosphere was cozy
+                            and the staff were incredibly friendly.”
+                        </p>
+
+                        <div class="text-sm text-amber-900/60 border-t border-amber-900/10 pt-4">
+                            Reviewed on May 2026
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Feedback 3 -->
+                <div class="min-w-full px-2">
+                    <div class="bg-[#F8F5F2] border border-amber-900/10 rounded-3xl shadow-xl p-8">
+
+                        <div class="flex items-center gap-4 mb-5">
+                            <img 
+                                class="w-14 h-14 rounded-full object-cover border-2 border-amber-900/20" 
+                                src="photo_2026-02-26_19-22-31.jpg" 
+                                alt="Customer"
+                            >
+
+                            <div>
+                                <h3 class="text-lg font-semibold text-amber-950">
+                                    Pheng Chiev
+                                </h3>
+
+                                <p class="text-sm text-amber-900/70">
+                                    Latte Addict • Since 2023
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-1 text-yellow-500 mb-4">
+                            ★ ★ ★ ★ ☆
+                        </div>
+
+                        <h2 class="text-2xl font-serif text-amber-950 mb-3">
+                            Cozy & Relaxing
+                        </h2>
+
+                        <p class="text-amber-900/80 leading-relaxed mb-5">
+                            “Perfect place to relax and enjoy premium coffee. The desserts were
+                            delicious too.”
+                        </p>
+
+                        <div class="text-sm text-amber-900/60 border-t border-amber-900/10 pt-4">
+                            Reviewed on April 2026
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex gap-4 mt-8">
+
+            <!-- Back Button -->
+            <button 
+                id="prevBtn"
+                class="w-12 h-12 flex items-center justify-center rounded-full bg-amber-900 text-white hover:bg-amber-800 transition text-2xl"
+            >
+                &#8592;
+            </button>
+
+            <!-- Next Button -->
+            <button 
+                id="nextBtn"
+                class="w-12 h-12 flex items-center justify-center rounded-full bg-amber-900 text-white hover:bg-amber-800 transition text-2xl"
+            >
+                &#8594;
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="w-full bg-[#E2D9CD] overflow-hidden">
+    
+        <div class="max-w-[1600px] mx-auto
+                    flex flex-col md:flex-row
+                    items-center justify-between">
+
+            <!-- Left Image -->
+            <div class="w-full md:w-1/3 flex justify-start">
+                <img 
+                    src="download.png"
+                    alt="Coffee Beans"
+                    class="w-full max-w-[500px] object-contain"
+                >
+            </div>
+
+            <!-- Center Content -->
+            <div class="w-full md:w-1/3 
+                        text-center md:text-left
+                        px-6 py-8 md:py-0">
+
+                <h2 class="text-2xl md:text-4xl 
+                        font-geometric font-bold
+                        text-black leading-tight">
+                    Jion in and ger 15% off!
+                </h2>
+                <div class="text-xl md:text-2xl 
+                        font-[Poppins] font-medium
+                        text-black leading-tight">Subscibe to our newsletter in get 15% off discount code.</div>
+
+                
+                <div class="flex items-center w-full max-w-xl bg-[#F8F5F2]  rounded-full shadow-lg overflow-hidden mt-10">
+
+                    <!-- Email Icon -->
+                    <div class="pl-5 text-amber-900 text-xl">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+
+                    <!-- Input -->
+                    <input 
+                        type="email" 
+                        placeholder="Email address"
+                        class="w-full px-4 py-4 bg-transparent outline-none text-amber-950 placeholder-amber-900/60 border-none"
+                    >
+
+                    <!-- Subscribe Button -->
+                    <button class="bg-amber-900 hover:bg-amber-950 text-white px-6 py-4 transition duration-300 flex items-center gap-2">
+                        <i class="fa-solid fa-mug-hot"></i>
+                        Subscribe
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- Right Image -->
+            <div class="w-full md:w-1/3 flex justify-end">
+                <img 
+                    src="download.png"
+                    alt="Coffee Beans"
+                    class="w-full max-w-[500px] object-contain"
+                >
+            </div>
+
+        </div>
+    </div>
+
+
+    
+
+    <footer class="bg-[#2B2118] text-[#F5E6D3] border-t border-amber-900/20">
+        <div class="max-w-screen-xl mx-auto px-6 py-14">
+
+            <!-- Top Section -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+
+                <!-- Logo & Description -->
+                <div>
+                    <a href="#" class="flex items-center gap-3 mb-5">
+                        <!-- Coffee Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            class="w-10 h-10 text-amber-300"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M8 21h8m-7-4h6a4 4 0 0 0 4-4V9H5v4a4 4 0 0 0 4 4Zm8-8h1a2 2 0 1 1 0 4h-1" />
+                        </svg>
+
+                        <span class="text-4xl italic font-serif text-amber-100">
+                            Coffeine
+                        </span>
+                    </a>
+
+                    <p class="text-[#C8B6A6] leading-relaxed text-sm">
+                        Freshly brewed coffee made with passion, warmth, and the finest coffee beans.
+                    </p>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h2 class="mb-5 text-lg font-semibold tracking-wide uppercase text-amber-200">
+                        Services
+                    </h2>
+
+                    <ul class="space-y-3 text-[#D8C3B1]">
+                        <li>
+                            <a href="#" class="hover:text-amber-300 transition flex items-center gap-2">
+                                
+                                <!-- Shop Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="w-4 h-4"
+                                    fill="none"
+                                    viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h18l-2 13H5L3 3Zm0 0L2 1m7 20a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm8 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z"/>
+                                </svg>
+
+                                Shop
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#block-btn" class="hover:text-amber-300 transition flex items-center gap-2">
+
+                                <!-- Order Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="w-4 h-4"
+                                    fill="none"
+                                    viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 17v-6h13v6M9 5h13v6H9V5Zm-4 0h4v12H5V5Z"/>
+                                </svg>
+
+                                Order Ahead
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="Menu.html" class="hover:text-amber-300 transition flex items-center gap-2">
+
+                                <!-- Menu Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="w-4 h-4"
+                                    fill="none"
+                                    viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M4 6h16M4 12h16M4 18h16"/>
+                                </svg>
+
+                                Menu
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Follow Us -->
+                <div>
+                    <h2 class="mb-5 text-lg font-semibold tracking-wide uppercase text-amber-200">
+                        Follow Us
+                    </h2>
+
+                    <ul class="space-y-3 text-[#D8C3B1]">
+                        <li>
+                            <a href="https://github.com/HengBoy850/Project-midterm-WCTI"
+                                class="hover:text-amber-300 transition flex items-center gap-2">
+
+                                <!-- GitHub Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="w-5 h-5"
+                                    fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path fill-rule="evenodd"
+                                        d="M12 2a10 10 0 0 0-3.162 19.49c.5.092.682-.217.682-.482
+                                        0-.237-.009-.866-.014-1.699-2.776.603-3.363-1.338-3.363-1.338
+                                        -.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608
+                                        1.004.07 1.532 1.031 1.532 1.031.892 1.529 2.341 1.087
+                                        2.91.832.091-.647.35-1.087.636-1.337-2.218-.252-4.555-1.109
+                                        -4.555-4.937 0-1.091.39-1.984 1.029-2.684-.103-.253-.446-1.27.098-2.647
+                                        0 0 .84-.269 2.75 1.025A9.564 9.564 0 0 1 12 6.844
+                                        c.85.004 1.705.115 2.504.337 1.909-1.294 2.748-1.025
+                                        2.748-1.025.546 1.377.202 2.394.1 2.647.64.7
+                                        1.028 1.593 1.028 2.684 0 3.838-2.341 4.682-4.566
+                                        4.93.359.31.678.92.678 1.855 0 1.337-.012 2.419-.012
+                                        2.747 0 .268.18.58.688.481A10.001 10.001 0 0 0 12 2Z"
+                                        clip-rule="evenodd"/>
+                                </svg>
+
+                                GitHub
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://discord.gg/sAkVMmhJ"
+                                class="hover:text-amber-300 transition flex items-center gap-2">
+
+                                <!-- Discord Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                    class="w-5 h-5"
+                                    fill="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path d="M20.317 4.369A19.791 19.791 0 0 0 15.885 3
+                                    c-.191.328-.403.775-.553 1.124a18.27 18.27 0 0 0-5.487
+                                    0A12.64 12.64 0 0 0 9.29 3a19.736 19.736 0 0 0-4.438
+                                    1.372C2.053 8.605 1.335 12.733 1.691 16.803a19.9 19.9
+                                    0 0 0 5.993 3.03c.486-.665.918-1.37 1.287-2.107
+                                    -.653-.247-1.274-.549-1.85-.892.155-.114.306-.233.452-.356
+                                    a14.427 14.427 0 0 0 12.122 0c.147.123.298.242.453.356
+                                    -.578.343-1.2.645-1.852.892.37.737.803 1.442 1.288
+                                    2.107a19.89 19.89 0 0 0 6-3.03c.418-4.708-.716-8.799-3.267-12.434Z"/>
+                                </svg>
+
+                                Discord
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h2 class="mb-5 text-lg font-semibold tracking-wide uppercase text-amber-200">
+                        Contact
+                    </h2>
+
+                    <ul class="space-y-3 text-[#D8C3B1] text-sm">
+                        <li class="flex items-center gap-2">
+                            
+                            <!-- Email Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                class="w-4 h-4"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M16 12H8m8 4H8m8-8H8m-2 12h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2Z"/>
+                            </svg>
+
+                            coffee@coffeine.com
+                        </li>
+
+                        <li class="flex items-center gap-2">
+
+                            <!-- Location Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                class="w-4 h-4"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.828
+                                    0l-4.243-4.243a8 8 0 1 1 11.314 0Z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/>
+                            </svg>
+
+                            Phnom Penh, Cambodia
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="border-t border-amber-900/20 mt-12 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+
+                <p class="text-sm text-[#B89F8A] text-center md:text-left">
+                    © 2026 Coffeine. Crafted with warmth & coffee.
+                </p>
+
+                <!-- Social Icons -->
+                <div class="flex items-center gap-5">
+
+                    <a href="#" class="hover:text-amber-300 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            class="w-5 h-5"
+                            fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path d="M13 3h4V0h-4a5 5 0 0 0-5 5v3H5v4h3v12h5V12h4l1-4h-5V5a1 1 0 0 1 1-1Z"/>
+                        </svg>
+                    </a>
+
+                    <a href="#" class="hover:text-amber-300 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            class="w-5 h-5"
+                            fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path d="M7.75 2C4.574 2 2 4.574 2 7.75v8.5C2 19.426 4.574 22 7.75 22h8.5C19.426 22 22 19.426 22 16.25v-8.5C22 4.574 19.426 2 16.25 2h-8.5Zm8.75 2a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Z"/>
+                        </svg>
+                    </a>
+
+                    <a href="#" class="hover:text-amber-300 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            class="w-5 h-5"
+                            fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path d="M22 5.8a8.5 8.5 0 0 1-2.357.646A4.118 4.118 0 0 0 21.448 4.1a8.224 8.224 0 0 1-2.605.996A4.107 4.107 0 0 0 11.85 8.03a11.65 11.65 0 0 1-8.457-4.287 4.106 4.106 0 0 0 1.27 5.477A4.072 4.072 0 0 1 2.8 8.713v.052a4.108 4.108 0 0 0 3.292 4.023 4.095 4.095 0 0 1-1.853.07 4.108 4.108 0 0 0 3.834 2.85A8.233 8.233 0 0 1 2 17.54a11.616 11.616 0 0 0 6.29 1.84c7.547 0 11.675-6.253 11.675-11.675 0-.178-.004-.355-.012-.53A8.18 8.18 0 0 0 22 5.8Z"/>
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+     
+    
+    <!-- LOGIN FORM MODAL -->
+    <div id="loginForm" class="hidden fixed inset-0 bg-black/40 flex justify-center items-center z-50 p-4">
+
+        <!-- Form Card -->
+        <div class="relative w-full max-w-md bg-[#F8F5F2] rounded-[32px] shadow-2xl border border-amber-900/10 p-8 md:p-10">
+
+            <!-- X Button -->
+            <button id="closeForm"
+                class="absolute top-5 right-5 w-10 h-10 flex items-center justify-center rounded-full bg-white/30 hover:bg-white text-amber-950 text-lg shadow-md transition duration-300"
+            >
+                ✕
+            </button>
+
+            <!-- Heading -->
+            <div class="text-center mb-8">
+                <h2 class="text-3xl md:text-4xl font-serif text-amber-950 mb-3">
+                    Welcome Back
+                </h2>
+                <p class="text-amber-900/70 text-sm md:text-base">
+                    Sign in to continue your coffee journey
+                </p>
+            </div>
+
+            <!-- Form -->
+            <form class="space-y-5">
+
+                <!-- Email -->
+                <div>
+                    <label for="email" class="block text-sm font-medium text-amber-950 mb-2">
+                        Email Address
+                    </label>
+
+                    <input 
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        class="w-full bg-white border border-amber-900/10 rounded-2xl px-5 py-3.5 text-amber-950 placeholder:text-amber-900/40 focus:outline-none focus:ring-2 focus:ring-amber-800/20 transition"
+                        required
+                    >
+                </div>
+
+                <!-- Password -->
+                <div>
+                    <label for="password" class="block text-sm font-medium text-amber-950 mb-2">
+                        Password
+                    </label>
+
+                    <input 
+                        type="password"
+                        id="password"
+                        placeholder="••••••••"
+                        class="w-full bg-white border border-amber-900/10 rounded-2xl px-5 py-3.5 text-amber-950 placeholder:text-amber-900/40 focus:outline-none focus:ring-2 focus:ring-amber-800/20 transition"
+                        required
+                    >
+                </div>
+
+                <!-- Checkbox -->
+                <div class="flex items-start gap-3 pt-1">
+                    <input 
+                        id="remember"
+                        type="checkbox"
+                        class="mt-1 w-4 h-4 rounded border-amber-900/20 text-amber-800 focus:ring-amber-700"
+                    >
+
+                    <label for="remember" class="text-sm text-amber-900/70 leading-relaxed">
+                        I agree to the 
+                        <a href="#" class="text-amber-950 font-medium hover:underline">
+                            terms & conditions
+                        </a>
+                    </label>
+                </div>
+
+                <!-- Button -->
+                <button 
+                    type="submit"
+                    class="w-full bg-amber-900 hover:bg-amber-950 text-white font-medium py-3.5 rounded-2xl transition duration-300 shadow-lg hover:shadow-xl"
+                >
+                    Sign In
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+
+
+    
+
+
+    <!-- ORDER FORM MODAL -->
+    <div class="orderForm hidden fixed inset-0 bg-black/40 flex justify-center items-start overflow-y-auto z-50 p-4">
+
+        <!-- CARD -->
+        <div
+        class="relative w-full max-w-md bg-[#F8F5F2] rounded-[32px] shadow-2xl border border-amber-900/10 p-8 md:p-10 my-10 max-h-[90vh] overflow-y-auto">
+
+            <!-- CLOSE -->
+            <button
+                class="closeOrderForm absolute top-5 right-5 w-10 h-10 flex items-center justify-center rounded-full bg-white hover:bg-gray-100 text-amber-950 text-lg shadow-md transition duration-300">
+                ✕
+            </button>
+
+            <!-- HEADING -->
+            <div class="text-center mb-8">
+                <h2 class="text-3xl md:text-4xl font-serif text-amber-950 mb-2">
+                    Coffee Order
+                </h2>
+
+                <p class="text-amber-900/70 text-sm">
+                    Order your favorite coffee easily
+                </p>
+            </div>
+
+            <!-- SELECTED COFFEE -->
+            <div class="bg-amber-100 rounded-2xl p-4 text-center mb-6">
+                <h3 class="selectedCoffee text-xl font-bold text-amber-950">
+                    Coffee Name
+                </h3>
+            </div>
+
+            <!-- FORM -->
+            <form class="space-y-5">
+
+                <!-- PHONE -->
+                <div>
+                    <label class="block text-sm font-medium text-amber-950 mb-2">
+                        Phone Number
+                    </label>
+
+                    <div
+                        class="flex items-center bg-white border border-amber-900/10 rounded-2xl px-4 py-3">
+
+                        <!-- PHONE ICON -->
+                        <svg class="w-5 h-5 text-amber-900/60 mr-3"
+                            xmlns="http://www.w3.org/2000/svg"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor">
+
+                            <path stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="1.5"
+                                d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a1.5 1.5 0 001.5-1.5v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106a1.5 1.5 0 00-1.465.417l-.97.97a12.035 12.035 0 01-5.516-5.516l.97-.97a1.5 1.5 0 00.417-1.465L7.963 3.602A1.125 1.125 0 006.872 2.75H5.5A1.5 1.5 0 004 4.25v2.5z" />
+                        </svg>
+
+                        <input
+                            type="tel"
+                            placeholder="Enter phone number"
+                            class="w-full outline-none bg-transparent text-amber-950 placeholder:text-amber-900/40 border-none">
+                    </div>
+                </div>
+
+                
+                <div>
+                    <label class="block text-sm font-medium text-amber-950 mb-2">
+                        Buyer's Location
+                    </label>
+
+                    <div class="flex items-center bg-white border border-amber-900/10 rounded-2xl px-4 py-3">
+
+                        <!-- LOCATION ICON BUTTON -->
+                        <button
+                            type="button"
+                            id="getLocation"
+                            class="mr-3 text-amber-900 hover:text-amber-950 transition">
+
+                            <svg class="w-5 h-5"
+                                xmlns="http://www.w3.org/2000/svg"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor">
+
+                                <path stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    stroke-width="1.5"
+                                    d="M12 21s6-4.35 6-10a6 6 0 10-12 0c0 5.65 6 10 6 10z" />
+
+                                <circle cx="12" cy="11" r="2.5" />
+                            </svg>
+                        </button>
+
+                        <!-- LOCATION INPUT -->
+                        <input
+                            id="locationInput"
+                            type="text"
+                            placeholder="Click icon to get location"
+                            class="w-full outline-none bg-transparent text-amber-950 placeholder:text-amber-900/40 border-none">
+                    </div>
+
+                    <!-- GOOGLE MAPS LINK -->
+                    <a
+                        id="mapLink"
+                        href="#"
+                        target="_blank"
+                        class="hidden mt-3 inline-flex items-center gap-2 text-sm font-medium text-amber-900 hover:text-amber-950 transition duration-300">
+
+                        <!-- LOCATION ICON -->
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            class="w-4 h-4"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor">
+
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="1.8"
+                                d="M12 21s6-4.35 6-10a6 6 0 10-12 0c0 5.65 6 10 6 10z" />
+
+                            <circle cx="12" cy="11" r="2.5" />
+                        </svg>
+
+                        View Selected Location
+                    </a>
+                </div>
+                <!-- </div> -->
+
+                <!-- COFFEE CUPS -->
+                <div>
+                    <label class="block text-sm font-medium text-amber-950 mb-3">
+                        Coffee Cups
+                    </label>
+
+                    <div class="flex items-center justify-center gap-4">
+
+                        <!-- MINUS -->
+                        <button type="button"
+                            class="minusCup w-10 h-10 rounded-full bg-amber-100 hover:bg-amber-200 text-xl text-amber-950 transition">
+                            -
+                        </button>
+
+                        <!-- NUMBER -->
+                        <span class="coffeeCount text-2xl font-bold text-amber-950">
+                            1
+                        </span>
+
+                        <!-- PLUS -->
+                        <button type="button"
+                            class="plusCup w-10 h-10 rounded-full bg-amber-900 hover:bg-amber-950 text-xl text-white transition">
+                            +
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- CAN SIZE -->
+                <div>
+                    <label class="block text-sm font-medium text-amber-950 mb-3">
+                        Can Size
+                    </label>
+
+                    <div class="flex items-center justify-center gap-4">
+
+                        <!-- SIZE MINUS -->
+                        <button type="button"
+                            class="sizeMinus w-10 h-10 rounded-full bg-amber-100 hover:bg-amber-200 text-xl text-amber-950 transition">
+                            -
+                        </button>
+
+                        <!-- SIZE TEXT -->
+                        <span class="canSize text-2xl font-bold text-amber-950">
+                            S
+                        </span>
+
+                        <!-- SIZE PLUS -->
+                        <button type="button"
+                            class="sizePlus w-10 h-10 rounded-full bg-amber-900 hover:bg-amber-950 text-xl text-white transition">
+                            +
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- QR CODE -->
+                <div class="flex flex-col items-center justify-center pt-2">
+
+                    <div
+                        class="w-56 h-56 bg-white rounded-2xl shadow-md flex items-center justify-center p-4">
+
+                        <img
+                            src="photo_2026-06-03_17-50-59.jpg"
+                            alt="QR Code"
+                            class="w-full h-full object-cover rounded-xl">
+                    </div>
+
+                    <p class="text-center text-sm text-amber-900/70 mt-3">
+                        Scan QR code for payment
+                    </p>
+                </div>
+
+                <!-- SEND -->
+               <a 
+                    href="https://pay.ababank.com/oRF8/v0uvqoco"
+                    target="_blank"
+                    class="block w-full bg-amber-950 hover:bg-amber-900 text-white font-medium py-3.5 rounded-2xl transition duration-300 shadow-lg hover:shadow-xl text-center py-3.5"
+                    >
+                    Send Order
+                </a>
+
+            </form>
+        </div>
+    </div>
+
+
+
+    <!-- <button type="submit"
+
+                class="w-full bg-amber-950 hover:bg-amber-900 text-white font-medium py-3.5 rounded-2xl transition duration-300 shadow-lg hover:shadow-xl">
+
+
+
+                Send Order
+
+            </button>  i wanted to add more idea when click on button sent order it take us to the program ABA and scans this image QR code -->
+    
+
+
+    <script src="midterm.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+</body>
+</html>
