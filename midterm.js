@@ -204,38 +204,100 @@ const slider = document.getElementById("feedback-slider");
     });
 
     
+    // const getLocationBtn = document.getElementById("getLocation");
+    // const locationInput = document.getElementById("locationInput");
+    // const mapLink = document.getElementById("mapLink");
+
+    // getLocationBtn.addEventListener("click", () => {
+
+    //     if (navigator.geolocation) {
+
+    //         navigator.geolocation.getCurrentPosition((position) => {
+
+    //             const lat = position.coords.latitude;
+    //             const lng = position.coords.longitude;
+
+                
+    //             const googleMapsURL = `https://www.google.com/maps?q=${lat},${lng}`;
+
+                
+    //             locationInput.value = googleMapsURL;
+
+               
+    //             mapLink.href = googleMapsURL;
+    //             mapLink.classList.remove("hidden");
+
+    //         }, () => {
+    //             alert("Unable to get location.");
+    //         });
+
+    //     } else {
+    //         alert("Geolocation is not supported by this browser.");
+    //     }
+    // });
+document.addEventListener("DOMContentLoaded", () => {
+
     const getLocationBtn = document.getElementById("getLocation");
     const locationInput = document.getElementById("locationInput");
     const mapLink = document.getElementById("mapLink");
 
     getLocationBtn.addEventListener("click", () => {
 
-        if (navigator.geolocation) {
+        if (!navigator.geolocation) {
+            alert("Geolocation is not supported.");
+            return;
+        }
 
-            navigator.geolocation.getCurrentPosition((position) => {
+        getLocationBtn.textContent = "Getting location...";
+
+        navigator.geolocation.getCurrentPosition(
+            (position) => {
 
                 const lat = position.coords.latitude;
                 const lng = position.coords.longitude;
 
-                // Google Maps Link
-                const googleMapsURL = `https://www.google.com/maps?q=${lat},${lng}`;
+                const coords = `${lat.toFixed(6)}, ${lng.toFixed(6)}`;
 
-                // Put link in input
-                locationInput.value = googleMapsURL;
+                // Google Maps link (works on mobile + desktop)
+                const googleMapsURL = `https://www.google.com/maps?q=${coords}`;
 
-                // Show clickable map link
+                // Better UX: show coordinates only
+                locationInput.value = coords;
+
+                // Show map link
                 mapLink.href = googleMapsURL;
                 mapLink.classList.remove("hidden");
 
-            }, () => {
-                alert("Unable to get location.");
-            });
+                getLocationBtn.textContent = "Location OK ✔";
 
-        } else {
-            alert("Geolocation is not supported by this browser.");
-        }
+            },
+            (error) => {
+
+                getLocationBtn.textContent = "Get Location";
+
+                switch (error.code) {
+                    case error.PERMISSION_DENIED:
+                        alert("Please allow location permission.");
+                        break;
+                    case error.POSITION_UNAVAILABLE:
+                        alert("Location not available.");
+                        break;
+                    case error.TIMEOUT:
+                        alert("Location timeout.");
+                        break;
+                    default:
+                        alert("Cannot get location.");
+                }
+            },
+            {
+                enableHighAccuracy: true,
+                timeout: 10000,
+                maximumAge: 0
+            }
+        );
     });
 
+});
     
 
     
